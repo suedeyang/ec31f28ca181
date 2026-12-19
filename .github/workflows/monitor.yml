@@ -1,0 +1,131 @@
+name: 高雄市 iPad 電量監控（每小時）
+
+on:
+  schedule:
+    # 每小時更新一次。GitHub 內建排程整點最塞、可能延遲，故意錯開分鐘數（UTC 時間）；
+    # 若要更準時，可另設 Google Apps Script 鬧鐘每小時觸發（見 gas/）。
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      initialize_history:
+        description: '首次架站且資料檔不存在時，建立空白紀錄'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["site/**", "scripts/**", "config.json", ".github/workflows/monitor.yml"]
+
+permissions:
+  contents: write
+  pages: write
+id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # 自動算出「你的帳號.github.io/你的專案名稱/」
+      - name: 算出監控站網址
+        run: |
+          owner="${GITHUB_REPOSITORY_OWNER,,}"
+          echo "SITE_URL=https://${owner}.github.io/${GITHUB_REPOSITORY#*/}/" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 取回上一次的狀態（用來累積半夜／連續低電量判斷與每日最低電量）
+        env:
+          INITIALIZE_HISTORY: ${{ inputs.initialize_history }}
+        run: |
+          status=$(curl -sSL --retry 3 --retry-delay 3 --max-time 60 -w '%{http_code}' "${SITE_URL}data/state.json?t=$(date +%s)" -o prev-state.json) || {
+            echo '無法下載上一輪狀態，停止更新以保護紀錄。' >&2
+            exit 1
+          }
+          if [ "$status" = 404 ] && [ "$INITIALIZE_HISTORY" = true ]; then
+            printf '%s\n' '{"generatedAt":"1970-01-01T00:00:00Z","devices":{}}' > prev-state.json
+            echo '首次架站：建立空白紀錄。'
+          elif [ "$status" != 200 ]; then
+            echo "上一輪狀態回應 HTTP $status，停止更新以保護紀錄。" >&2
+            exit 1
+          fi
+
+      - name: 還原私密網段表（只存在 Secret，不進 repo）
+        env:
+          IP_RANGES_JSON: ${{ secrets.IP_RANGES_JSON }}
+        run: |
+          if [ -z "$IP_RANGES_JSON" ]; then
+            echo '未設定 Secret IP_RANGES_JSON：官方網段表缺失，停止更新以免自動判校悄悄失效。請依 README-設定步驟.md 設定後再跑。' >&2
+            exit 1
+          fi
+          printf '%s' "$IP_RANGES_JSON" > scripts/ip-ranges.json
+          python3 -c "import json; d=json.load(open('scripts/ip-ranges.json',encoding='utf-8')); print('網段表 OK：', len(d.get('ranges',{})), '個網段')"
+
+      - name: 從 Jamf School 抓全市最新電量
+        env:
+          # Jamf School 唯讀金鑰：Network ID 與 API Key 放 Secrets；Base URL 非機密，可直接寫
+          JAMF_BASE_URL: https://twboekaohsiung.jamfcloud.com/api
+          JAMF_NETWORK_ID: ${{ secrets.JAMF_NETWORK_ID }}
+          SCHOOL_FILE_SECRET: ${{ secrets.SCHOOL_FILE_SECRET }}
+          JAMF_API_KEY: ${{ secrets.JAMF_API_KEY }}
+        run: python scripts/fetch_city.py --prev prev-state.json --outdir site/data --privatedir private
+
+      - name: 把網段對照表同步到 IP 判定服務（GAS，不公開）
+        env:
+          GAS_LOOKUP_URL: ${{ secrets.GAS_LOOKUP_URL }}
+          GAS_ADMIN_TOKEN: ${{ secrets.GAS_ADMIN_TOKEN }}
+        run: |
+          if [ -n "$GAS_LOOKUP_URL" ] && [ -n "$GAS_ADMIN_TOKEN" ]; then
+            python3 - <<'PY'
+          import json, os, urllib.request
+          table = json.load(open('private/ipmap-private.json', encoding='utf-8'))
+          body = json.dumps({'token': os.environ['GAS_ADMIN_TOKEN'], 'table': table}).encode()
+          req = urllib.request.Request(os.environ['GAS_LOOKUP_URL'], data=body, headers={'Content-Type': 'application/json'})
+          with urllib.request.urlopen(req, timeout=60) as r:
+              print('GAS 同步回應：', r.read().decode()[:200])
+          PY
+          else
+            echo '未設定 GAS_LOOKUP_URL／GAS_ADMIN_TOKEN，略過網段表同步（IP 判定將無法運作）'
+          fi
+
+      - name: 保持排程不被停用（超過 30 天沒更新就提交一次）
+        run: |
+          last=$(git log -1 --format=%ct)
+          if [ $(( $(date +%s) - last )) -gt 2592000 ]; then
+            date -u +%FT%TZ > .github/keepalive
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add .github/keepalive
+            git commit -m "chore: 保持排程啟用"
+            git push
+          fi
+
+      - name: 分享卡片網址換成這個專案的網址（LINE、Facebook 預覽圖才抓得到）
+        run: sed -i "s#https://suedeyang.github.io/kaohsiung-battery-monitor/#${SITE_URL}#g" site/index.html
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      # GitHub 偶爾剛收下網頁包裹、自己卻還查不到（Found 0 artifact），先等一下再發布，失敗就再試一次
+      - name: 等 GitHub 登記好網頁包裹
+        run: sleep 8
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: 發布失敗時等 30 秒再試
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
