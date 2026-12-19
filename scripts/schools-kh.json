@@ -1,0 +1,2686 @@
+{
+ "source": "高雄市政府教育局學校資料 Open Data (kh.edu.tw/json/schools), snapshot 2026-12-19",
+ "schools": [
+  {
+   "schoolId": "124X9J",
+   "name": "鳥松幼兒園",
+   "district": "鳥松區",
+   "level": "幼兒園",
+   "degree": 1
+  },
+  {
+   "schoolId": "124X9I",
+   "name": "仁武幼兒園",
+   "district": "仁武區",
+   "level": "幼兒園",
+   "degree": 1
+  },
+  {
+   "schoolId": "124X9H",
+   "name": "大寮幼兒園",
+   "district": "大寮區",
+   "level": "幼兒園",
+   "degree": 1
+  },
+  {
+   "schoolId": "124672",
+   "name": "北嶺國小",
+   "district": "路竹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124673",
+   "name": "一甲國小",
+   "district": "路竹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124670",
+   "name": "竹滬國小",
+   "district": "路竹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "573501",
+   "name": "前金國中",
+   "district": "前金區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124550",
+   "name": "鳳翔國中",
+   "district": "鳳山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124671",
+   "name": "三埤國小",
+   "district": "路竹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613610",
+   "name": "漢民國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613611",
+   "name": "華山國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613612",
+   "name": "港和國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124X9L",
+   "name": "路竹幼兒園",
+   "district": "路竹區",
+   "level": "幼兒園",
+   "degree": 1
+  },
+  {
+   "schoolId": "124548",
+   "name": "桃源國中",
+   "district": "桃源區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124669",
+   "name": "下坑國小",
+   "district": "路竹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533606",
+   "name": "勝利國小",
+   "district": "左營區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613602",
+   "name": "鳳林國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124549",
+   "name": "中崙國中",
+   "district": "鳳山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "533605",
+   "name": "明德國小",
+   "district": "左營區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124546",
+   "name": "嘉興國中",
+   "district": "岡山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124667",
+   "name": "路竹國小",
+   "district": "路竹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533604",
+   "name": "新民國小",
+   "district": "左營區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "613604",
+   "name": "青山國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124547",
+   "name": "茂林國中",
+   "district": "茂林區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124668",
+   "name": "大社國小",
+   "district": "路竹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533603",
+   "name": "新莊國小",
+   "district": "左營區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613605",
+   "name": "太平國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124302",
+   "name": "文山高中",
+   "district": "鳥松區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "124544",
+   "name": "一甲國中",
+   "district": "路竹區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124665",
+   "name": "中路國小",
+   "district": "阿蓮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533602",
+   "name": "舊城國小",
+   "district": "左營區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613606",
+   "name": "鳳鳴國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124545",
+   "name": "大灣國中",
+   "district": "仁武區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124666",
+   "name": "復安國小",
+   "district": "阿蓮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533601",
+   "name": "左營國小",
+   "district": "左營區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613607",
+   "name": "坪頂國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124542",
+   "name": "那瑪夏國中",
+   "district": "那瑪夏區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "613608",
+   "name": "二苓國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124543",
+   "name": "青年國中",
+   "district": "鳳山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124664",
+   "name": "阿蓮國小",
+   "district": "阿蓮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613609",
+   "name": "桂林國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "583301",
+   "name": "中正高中",
+   "district": "苓雅區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "533609",
+   "name": "新上國小",
+   "district": "左營區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533608",
+   "name": "永清國小",
+   "district": "左營區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533607",
+   "name": "屏山國小",
+   "district": "左營區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124661",
+   "name": "崇德國小",
+   "district": "田寮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124541",
+   "name": "蚵寮國中",
+   "district": "梓官區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124660",
+   "name": "新興國小",
+   "district": "田寮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613601",
+   "name": "小港國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124537",
+   "name": "甲仙國中",
+   "district": "甲仙區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124658",
+   "name": "鳳雄國小",
+   "district": "燕巢區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124538",
+   "name": "中芸國中",
+   "district": "林園區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124659",
+   "name": "金山國小",
+   "district": "燕巢區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124535",
+   "name": "杉林國中",
+   "district": "杉林區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124656",
+   "name": "深水國小",
+   "district": "燕巢區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124536",
+   "name": "內門國中",
+   "district": "內門區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124657",
+   "name": "安招國小",
+   "district": "燕巢區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124654",
+   "name": "燕巢國小",
+   "district": "燕巢區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124534",
+   "name": "寶來國中",
+   "district": "六龜區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124655",
+   "name": "橫山國小",
+   "district": "燕巢區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533612",
+   "name": "新光國小",
+   "district": "左營區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124531",
+   "name": "南隆國中",
+   "district": "美濃區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124652",
+   "name": "甲圍國小",
+   "district": "橋頭區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533611",
+   "name": "文府國小",
+   "district": "左營區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124532",
+   "name": "龍肚國中",
+   "district": "美濃區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124653",
+   "name": "興糖國小",
+   "district": "橋頭區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533610",
+   "name": "福山國小",
+   "district": "左營區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124539",
+   "name": "中庄國中",
+   "district": "大寮區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "563601",
+   "name": "新興國小",
+   "district": "新興區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "563603",
+   "name": "信義國小",
+   "district": "新興區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "563602",
+   "name": "大同國小",
+   "district": "新興區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124650",
+   "name": "仕隆國小",
+   "district": "橋頭區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124530",
+   "name": "美濃國中",
+   "district": "美濃區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124651",
+   "name": "五林國小",
+   "district": "橋頭區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "563604",
+   "name": "七賢國小",
+   "district": "新興區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124526",
+   "name": "彌陀國中",
+   "district": "彌陀區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124647",
+   "name": "後紅國小",
+   "district": "岡山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124527",
+   "name": "旗山國中",
+   "district": "旗山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124648",
+   "name": "和平國小",
+   "district": "岡山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124524",
+   "name": "茄萣國中",
+   "district": "茄萣區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124645",
+   "name": "嘉興國小",
+   "district": "岡山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124525",
+   "name": "田寮國中",
+   "district": "田寮區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124646",
+   "name": "兆湘國小",
+   "district": "岡山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124643",
+   "name": "岡山國小",
+   "district": "岡山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124523",
+   "name": "湖內國中",
+   "district": "湖內區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124644",
+   "name": "前峰國小",
+   "district": "岡山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124520",
+   "name": "燕巢國中",
+   "district": "燕巢區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124641",
+   "name": "仁美國小",
+   "district": "鳥松區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124762",
+   "name": "鳳翔國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124521",
+   "name": "阿蓮國中",
+   "district": "阿蓮區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124642",
+   "name": "大華國小",
+   "district": "鳥松區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124528",
+   "name": "圓富國中",
+   "district": "旗山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124529",
+   "name": "大洲國中",
+   "district": "旗山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "543504",
+   "name": "國昌國中",
+   "district": "楠梓區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "543503",
+   "name": "後勁國中",
+   "district": "楠梓區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "543505",
+   "name": "翠屏國中小",
+   "district": "楠梓區",
+   "level": "國中小",
+   "degree": 6
+  },
+  {
+   "schoolId": "543502",
+   "name": "右昌國中",
+   "district": "楠梓區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "543501",
+   "name": "楠梓國中",
+   "district": "楠梓區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124760",
+   "name": "蔡文國小",
+   "district": "路竹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124640",
+   "name": "鳥松國小",
+   "district": "鳥松區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124761",
+   "name": "文華國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124515",
+   "name": "岡山國中",
+   "district": "岡山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124636",
+   "name": "八卦國小",
+   "district": "仁武區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124757",
+   "name": "王公國小",
+   "district": "林園區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124516",
+   "name": "前峰國中",
+   "district": "岡山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124637",
+   "name": "灣內國小",
+   "district": "仁武區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124758",
+   "name": "壽天國小",
+   "district": "岡山區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "553302",
+   "name": "三民高中",
+   "district": "三民區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "124634",
+   "name": "仁武國小",
+   "district": "仁武區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124755",
+   "name": "民權國小",
+   "district": "那瑪夏區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "553301",
+   "name": "高雄中學",
+   "district": "三民區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "124514",
+   "name": "大社國中",
+   "district": "大社區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124635",
+   "name": "烏林國小",
+   "district": "仁武區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124756",
+   "name": "後庄國小",
+   "district": "大寮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124632",
+   "name": "興田國小",
+   "district": "大樹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124753",
+   "name": "橋頭國小",
+   "district": "橋頭區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124512",
+   "name": "鳥松國中",
+   "district": "鳥松區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124633",
+   "name": "龍目國小",
+   "district": "大樹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124754",
+   "name": "興達國小",
+   "district": "茄萣區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124630",
+   "name": "水寮國小",
+   "district": "大樹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124751",
+   "name": "過埤國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124510",
+   "name": "溪埔國中",
+   "district": "大樹區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124631",
+   "name": "小坪國小",
+   "district": "大樹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124752",
+   "name": "中崙國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124519",
+   "name": "梓官國中",
+   "district": "梓官區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124517",
+   "name": "永安國中",
+   "district": "永安區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124638",
+   "name": "大社國小",
+   "district": "大社區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124518",
+   "name": "橋頭國中",
+   "district": "橋頭區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124639",
+   "name": "嘉誠國小",
+   "district": "大社區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "521301",
+   "name": "明誠高中",
+   "district": "鼓山區",
+   "level": "國中小",
+   "degree": 14
+  },
+  {
+   "schoolId": "523601",
+   "name": "鼓山國小",
+   "district": "鼓山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "521303",
+   "name": "大榮高中",
+   "district": "鼓山區",
+   "level": "國中小",
+   "degree": 15
+  },
+  {
+   "schoolId": "523603",
+   "name": "內惟國小",
+   "district": "鼓山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "523602",
+   "name": "鼓岩國小",
+   "district": "鼓山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "523605",
+   "name": "壽山國小",
+   "district": "鼓山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "523604",
+   "name": "中山國小",
+   "district": "鼓山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "523607",
+   "name": "九如國小",
+   "district": "鼓山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "523606",
+   "name": "龍華國小",
+   "district": "鼓山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "120303",
+   "name": "鳳山高中",
+   "district": "鳳山區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "583503",
+   "name": "大仁國中",
+   "district": "苓雅區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "533402",
+   "name": "三民家商",
+   "district": "左營區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "533401",
+   "name": "海青工商",
+   "district": "左營區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "583505",
+   "name": "英明國中",
+   "district": "苓雅區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "583502",
+   "name": "五福國中",
+   "district": "苓雅區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "583501",
+   "name": "苓雅國中",
+   "district": "苓雅區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "120304",
+   "name": "岡山高中",
+   "district": "岡山區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "533301",
+   "name": "左營高中",
+   "district": "左營區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "593301",
+   "name": "前鎮高中",
+   "district": "前鎮區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "124340",
+   "name": "福誠高中",
+   "district": "鳳山區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "593302",
+   "name": "瑞祥高中",
+   "district": "前鎮區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "610405",
+   "name": "高餐大附中",
+   "district": "小港區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "124698",
+   "name": "東門國小",
+   "district": "美濃區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124699",
+   "name": "吉洋國小",
+   "district": "美濃區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124333",
+   "name": "六龜高中",
+   "district": "六龜區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "124697",
+   "name": "美濃國小",
+   "district": "美濃區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124694",
+   "name": "嶺口國小",
+   "district": "旗山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "573602",
+   "name": "建國國小",
+   "district": "前金區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "521401",
+   "name": "中華藝校",
+   "district": "鼓山區",
+   "level": "高中職",
+   "degree": 10
+  },
+  {
+   "schoolId": "573601",
+   "name": "前金國小",
+   "district": "前金區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124692",
+   "name": "圓潭國小",
+   "district": "旗山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124693",
+   "name": "旗尾國小",
+   "district": "旗山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124690",
+   "name": "溪洲國小",
+   "district": "旗山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124691",
+   "name": "鼓山國小",
+   "district": "旗山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533506",
+   "name": "文府國中",
+   "district": "左營區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "120401",
+   "name": "旗山農工",
+   "district": "旗山區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "124689",
+   "name": "旗山國小",
+   "district": "旗山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533505",
+   "name": "福山國中",
+   "district": "左營區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "120402",
+   "name": "岡山農工",
+   "district": "岡山區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "533504",
+   "name": "龍華國中",
+   "district": "左營區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124687",
+   "name": "梓官國小",
+   "district": "梓官區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533503",
+   "name": "立德國中",
+   "district": "左營區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124688",
+   "name": "蚵寮國小",
+   "district": "梓官區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533502",
+   "name": "大義國中",
+   "district": "左營區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124322",
+   "name": "路竹高中",
+   "district": "路竹區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "124685",
+   "name": "南安國小",
+   "district": "彌陀區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533501",
+   "name": "左營國中",
+   "district": "左營區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124686",
+   "name": "壽齡國小",
+   "district": "彌陀區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "120409",
+   "name": "鳳山商工",
+   "district": "鳳山區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "543302",
+   "name": "楠梓高中",
+   "district": "楠梓區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "543301",
+   "name": "中山高中",
+   "district": "楠梓區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "124683",
+   "name": "新港國小",
+   "district": "永安區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124684",
+   "name": "彌陀國小",
+   "district": "彌陀區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124681",
+   "name": "砂崙國小",
+   "district": "茄萣區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124682",
+   "name": "永安國小",
+   "district": "永安區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124680",
+   "name": "成功國小",
+   "district": "茄萣區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124678",
+   "name": "三侯國小",
+   "district": "湖內區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124679",
+   "name": "茄萣國小",
+   "district": "茄萣區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124313",
+   "name": "仁武高中",
+   "district": "仁武區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "124676",
+   "name": "大湖國小",
+   "district": "湖內區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124677",
+   "name": "海埔國小",
+   "district": "湖內區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124311",
+   "name": "林園高中",
+   "district": "林園區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "124674",
+   "name": "文賢國小",
+   "district": "湖內區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124675",
+   "name": "明宗國小",
+   "district": "湖內區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "563301",
+   "name": "新興高中",
+   "district": "新興區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "540301",
+   "name": "中山大學附屬國光高中",
+   "district": "楠梓區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "124702",
+   "name": "廣興國小",
+   "district": "美濃區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "553611",
+   "name": "東光國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124703",
+   "name": "龍山國小",
+   "district": "美濃區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "553610",
+   "name": "光武國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124700",
+   "name": "龍肚國小",
+   "district": "美濃區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124701",
+   "name": "中壇國小",
+   "district": "美濃區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "581402",
+   "name": "三信家商",
+   "district": "苓雅區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "553614",
+   "name": "河堤國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "553613",
+   "name": "陽明國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "553612",
+   "name": "河濱國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124708",
+   "name": "新發國小",
+   "district": "六龜區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124709",
+   "name": "龍興國小",
+   "district": "六龜區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124706",
+   "name": "六龜國小",
+   "district": "六龜區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124707",
+   "name": "荖濃國小",
+   "district": "六龜區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124704",
+   "name": "福安國小",
+   "district": "美濃區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "121318",
+   "name": "正義高中",
+   "district": "鳳山區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "124705",
+   "name": "吉東國小",
+   "district": "美濃區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "593502",
+   "name": "前鎮國中",
+   "district": "前鎮區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "593503",
+   "name": "瑞豐國中",
+   "district": "前鎮區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "593504",
+   "name": "光華國中",
+   "district": "前鎮區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "593505",
+   "name": "興仁國中",
+   "district": "前鎮區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "593501",
+   "name": "獅甲國中",
+   "district": "前鎮區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "551301",
+   "name": "立志高中",
+   "district": "三民區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "553604",
+   "name": "十全國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "553603",
+   "name": "愛國國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "553602",
+   "name": "鼎金國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "523301",
+   "name": "鼓山高中",
+   "district": "鼓山區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "553601",
+   "name": "三民國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "553608",
+   "name": "民族國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "553607",
+   "name": "獅湖國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "553606",
+   "name": "博愛國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "553605",
+   "name": "正興國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "121306",
+   "name": "新光高中",
+   "district": "大寮區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "121307",
+   "name": "普門中學",
+   "district": "大樹區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "553609",
+   "name": "莊敬國小",
+   "district": "三民區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "513501",
+   "name": "鹽埕國中",
+   "district": "鹽埕區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "523502",
+   "name": "壽山國中",
+   "district": "鼓山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "583F01",
+   "name": "高雄特殊教育學校",
+   "district": "苓雅區",
+   "level": "特教學校",
+   "degree": 14
+  },
+  {
+   "schoolId": "523504",
+   "name": "七賢國中",
+   "district": "鼓山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "523503",
+   "name": "明華國中",
+   "district": "鼓山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "583607",
+   "name": "中正國小",
+   "district": "苓雅區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "583606",
+   "name": "福東國小",
+   "district": "苓雅區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "121413",
+   "name": "高英工商",
+   "district": "大寮區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "583608",
+   "name": "福康國小",
+   "district": "苓雅區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "583603",
+   "name": "五權國小",
+   "district": "苓雅區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "583602",
+   "name": "成功國小",
+   "district": "苓雅區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "121410",
+   "name": "旗美商工",
+   "district": "美濃區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "583605",
+   "name": "四維國小",
+   "district": "苓雅區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "120320",
+   "name": "高科實中",
+   "district": "楠梓區",
+   "level": "國中小",
+   "degree": 6
+  },
+  {
+   "schoolId": "533302",
+   "name": "新莊高中",
+   "district": "左營區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "583604",
+   "name": "凱旋國小",
+   "district": "苓雅區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "581302",
+   "name": "道明中學",
+   "district": "苓雅區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "583601",
+   "name": "苓洲國小",
+   "district": "苓雅區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "581301",
+   "name": "復華高中",
+   "district": "苓雅區",
+   "level": "國中小",
+   "degree": 15
+  },
+  {
+   "schoolId": "121415",
+   "name": "華德工家",
+   "district": "茄萣區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "121417",
+   "name": "高苑工商",
+   "district": "橋頭區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "593401",
+   "name": "中正高工",
+   "district": "前鎮區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "613301",
+   "name": "小港高中",
+   "district": "小港區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "120311",
+   "name": "旗美高中",
+   "district": "旗山區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "551402",
+   "name": "樹德家商",
+   "district": "三民區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "120319",
+   "name": "鳳新高中",
+   "district": "鳳山區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "573X01",
+   "name": "前金幼兒園",
+   "district": "前金區",
+   "level": "幼兒園",
+   "degree": 1
+  },
+  {
+   "schoolId": "513603",
+   "name": "光榮國小",
+   "district": "鹽埕區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "513602",
+   "name": "忠孝國小",
+   "district": "鹽埕區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "513601",
+   "name": "鹽埕國小",
+   "district": "鹽埕區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "121405",
+   "name": "中山工商",
+   "district": "大寮區",
+   "level": "高中職",
+   "degree": 12
+  },
+  {
+   "schoolId": "603501",
+   "name": "旗津國中",
+   "district": "旗津區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "603603",
+   "name": "中洲國小",
+   "district": "旗津區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "543610",
+   "name": "藍田國小",
+   "district": "楠梓區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124750",
+   "name": "山頂國小",
+   "district": "大寮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "573301",
+   "name": "高雄女中",
+   "district": "前金區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "124504",
+   "name": "五甲國中",
+   "district": "鳳山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124625",
+   "name": "大寮國小",
+   "district": "大寮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124746",
+   "name": "觀音國小",
+   "district": "大社區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124505",
+   "name": "鳳甲國中",
+   "district": "鳳山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124626",
+   "name": "大樹國小",
+   "district": "大樹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124747",
+   "name": "竹後國小",
+   "district": "仁武區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124623",
+   "name": "中庄國小",
+   "district": "大寮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124744",
+   "name": "登發國小",
+   "district": "仁武區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124503",
+   "name": "鳳西國中",
+   "district": "鳳山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124624",
+   "name": "溪寮國小",
+   "district": "大寮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124745",
+   "name": "竹圍國小",
+   "district": "岡山區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124621",
+   "name": "昭明國小",
+   "district": "大寮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124742",
+   "name": "文德國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124501",
+   "name": "鳳山國中",
+   "district": "鳳山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124622",
+   "name": "潮寮國小",
+   "district": "大寮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124743",
+   "name": "瑞興國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124740",
+   "name": "鳳西國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124620",
+   "name": "忠義國小",
+   "district": "大寮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124741",
+   "name": "維新國小",
+   "district": "永安區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124508",
+   "name": "潮寮國中",
+   "district": "大寮區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124629",
+   "name": "姑山國小",
+   "district": "大樹區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124509",
+   "name": "大樹國中",
+   "district": "大樹區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124506",
+   "name": "忠孝國中",
+   "district": "鳳山區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124627",
+   "name": "九曲國小",
+   "district": "大樹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124748",
+   "name": "正義國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124507",
+   "name": "大寮國中",
+   "district": "大寮區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124628",
+   "name": "溪埔國小",
+   "district": "大樹區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124749",
+   "name": "福誠國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "543603",
+   "name": "援中國小",
+   "district": "楠梓區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "543602",
+   "name": "後勁國小",
+   "district": "楠梓區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "543605",
+   "name": "莒光國小",
+   "district": "楠梓區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "543604",
+   "name": "右昌國小",
+   "district": "楠梓區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "543601",
+   "name": "楠梓國小",
+   "district": "楠梓區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "543607",
+   "name": "楠陽國小",
+   "district": "楠梓區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "543606",
+   "name": "加昌國小",
+   "district": "楠梓區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "543609",
+   "name": "油廠國小",
+   "district": "楠梓區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124614",
+   "name": "中芸國小",
+   "district": "林園區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124735",
+   "name": "建山國小",
+   "district": "桃源區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "533X05",
+   "name": "裕誠幼兒園",
+   "district": "左營區",
+   "level": "幼兒園",
+   "degree": 1
+  },
+  {
+   "schoolId": "124615",
+   "name": "港埔國小",
+   "district": "林園區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124736",
+   "name": "興中國小",
+   "district": "桃源區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "553401",
+   "name": "高雄高工",
+   "district": "三民區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "124612",
+   "name": "忠孝國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124733",
+   "name": "多納國小",
+   "district": "茂林區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124613",
+   "name": "林園國小",
+   "district": "林園區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124734",
+   "name": "桃源國小",
+   "district": "桃源區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124610",
+   "name": "中山國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124731",
+   "name": "民生國小",
+   "district": "那瑪夏區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124611",
+   "name": "新甲國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124732",
+   "name": "茂林國小",
+   "district": "茂林區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "543F01",
+   "name": "楠梓特殊學校",
+   "district": "楠梓區",
+   "level": "特教學校",
+   "degree": 15
+  },
+  {
+   "schoolId": "124618",
+   "name": "永芳國小",
+   "district": "大寮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124739",
+   "name": "鎮北國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "603601",
+   "name": "旗津國小",
+   "district": "旗津區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124619",
+   "name": "翁園國小",
+   "district": "大寮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "603602",
+   "name": "大汕國小",
+   "district": "旗津區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124616",
+   "name": "金潭國小",
+   "district": "林園區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124737",
+   "name": "寶山國小",
+   "district": "桃源區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124617",
+   "name": "汕尾國小",
+   "district": "林園區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124738",
+   "name": "樟山國小",
+   "district": "桃源區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124F01",
+   "name": "仁武特殊教育學校",
+   "district": "仁武區",
+   "level": "特教學校",
+   "degree": 15
+  },
+  {
+   "schoolId": "563401",
+   "name": "高雄高商",
+   "district": "新興區",
+   "level": "高中職",
+   "degree": 8
+  },
+  {
+   "schoolId": "593612",
+   "name": "佛公國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "593613",
+   "name": "民權國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "593614",
+   "name": "紅毛港國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "593610",
+   "name": "瑞祥國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "593611",
+   "name": "鎮昌國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124603",
+   "name": "文山國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613503",
+   "name": "中山國中",
+   "district": "小港區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124604",
+   "name": "中正國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124725",
+   "name": "甲仙國小",
+   "district": "甲仙區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613504",
+   "name": "明義國中",
+   "district": "小港區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124601",
+   "name": "鳳山國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124722",
+   "name": "木柵國小",
+   "district": "內門區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124602",
+   "name": "大東國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124720",
+   "name": "溝坪國小",
+   "district": "內門區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124721",
+   "name": "金竹國小",
+   "district": "內門區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124609",
+   "name": "五福國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124607",
+   "name": "誠正國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "999997",
+   "name": "社會教育館",
+   "district": "小港區",
+   "level": "其他",
+   "degree": 0
+  },
+  {
+   "schoolId": "124608",
+   "name": "南成國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "999998",
+   "name": "體育處",
+   "district": "",
+   "level": "其他",
+   "degree": 0
+  },
+  {
+   "schoolId": "124605",
+   "name": "五甲國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124726",
+   "name": "小林國小",
+   "district": "甲仙區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124606",
+   "name": "曹公國小",
+   "district": "鳳山區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "999996",
+   "name": "家庭教育中心",
+   "district": "新興區",
+   "level": "其他",
+   "degree": 0
+  },
+  {
+   "schoolId": "593605",
+   "name": "愛群國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "593606",
+   "name": "復興國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "593607",
+   "name": "瑞豐國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "999999",
+   "name": "教育局",
+   "district": "鳳山區",
+   "level": "其他",
+   "degree": 0
+  },
+  {
+   "schoolId": "593608",
+   "name": "明正國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "593601",
+   "name": "前鎮國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "593602",
+   "name": "獅甲國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "593603",
+   "name": "仁愛國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "593604",
+   "name": "樂群國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613501",
+   "name": "小港國中",
+   "district": "小港區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "613502",
+   "name": "鳳林國中",
+   "district": "小港區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124713",
+   "name": "上平國小",
+   "district": "杉林區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "553501",
+   "name": "鼎金國中",
+   "district": "三民區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "613613",
+   "name": "鳳陽國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124714",
+   "name": "新庄國小",
+   "district": "杉林區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "613614",
+   "name": "明義國小",
+   "district": "小港區",
+   "level": "國小",
+   "degree": 2
+  },
+  {
+   "schoolId": "124711",
+   "name": "寶來國小",
+   "district": "六龜區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "123501",
+   "name": "巴楠花部落中小學",
+   "district": "杉林區",
+   "level": "國中小",
+   "degree": 7
+  },
+  {
+   "schoolId": "124712",
+   "name": "月美國小",
+   "district": "杉林區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "121320",
+   "name": "義大國際高中",
+   "district": "大樹區",
+   "level": "國中小",
+   "degree": 14
+  },
+  {
+   "schoolId": "553505",
+   "name": "正興國中",
+   "district": "三民區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "593F01",
+   "name": "成功特殊教育學校",
+   "district": "前鎮區",
+   "level": "特教學校",
+   "degree": 14
+  },
+  {
+   "schoolId": "124710",
+   "name": "新威國小",
+   "district": "六龜區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "553504",
+   "name": "陽明國中",
+   "district": "三民區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "553503",
+   "name": "民族國中",
+   "district": "三民區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "553502",
+   "name": "三民國中",
+   "district": "三民區",
+   "level": "國中",
+   "degree": 4
+  },
+  {
+   "schoolId": "124719",
+   "name": "觀亭國小",
+   "district": "內門區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "580301",
+   "name": "高師大附中",
+   "district": "苓雅區",
+   "level": "國中小",
+   "degree": 14
+  },
+  {
+   "schoolId": "593609",
+   "name": "光華國小",
+   "district": "前鎮區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124718",
+   "name": "內門國小",
+   "district": "內門區",
+   "level": "國小",
+   "degree": 3
+  },
+  {
+   "schoolId": "124716",
+   "name": "杉林國小",
+   "district": "杉林區",
+   "level": "國小",
+   "degree": 3
+  }
+ ]
+}

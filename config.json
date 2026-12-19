@@ -1,0 +1,23 @@
+{
+  "_說明": "高雄市全市版 iPad 電量監控站設定。改完推上 GitHub 就會自動套用。lookupUrl：IP 判定服務（GAS 網頁應用程式）網址，部署 GAS 後填入；網段對照表只存在該服務端，不隨網頁發布。schoolIpPrefixes：裝置 IP 推導備援網段時認定的教育網路前綴。網站不放任何 Jamf School 連結。",
+  "historyDays": 14,
+  "jamfBaseUrl": "https://twboekaohsiung.jamfcloud.com/api",
+  "night": {
+    "end": "07:30",
+    "start": "00:00"
+  },
+  "schoolIpPrefixes": [
+    "163.32.",
+    "163.16.",
+    "163.28."
+  ],
+  "thresholds": {
+    "critical": 20,
+    "low": 50,
+    "nightFull": 80,
+    "softStaleHours": 72,
+    "staleHours": 120
+  },
+  "utcOffsetHours": 8,
+  "lookupUrl": ""
+}
