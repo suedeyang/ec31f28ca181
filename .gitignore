@@ -1,0 +1,7 @@
+# 私密網段表：只存 GitHub Secret / 本機，不進 repo
+scripts/ip-ranges.json
+private/
+prev-state.json
+site/data/
+__pycache__/
+*.pyc
