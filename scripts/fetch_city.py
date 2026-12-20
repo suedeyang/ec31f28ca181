@@ -461,9 +461,11 @@ def build_school_matcher():
         cands = by_core.get(core_name(name)) or []
         d = district_of(name)
         if len(cands) == 1:
-            # 同名校（縣市合併後不同區同校名）：名稱帶行政區時，候選校的
-            # 行政區不同就視為不是同一間，不可因「只有一個候選」就誤配。
-            if d and cands[0].get("district") and cands[0].get("district") != d:
+            # 單一候選也要核對行政區：名稱帶行政區且與候選不同 → 不是同一校
+            # （例：田寮區新興國小不可對到新興區新興國小）。名稱無行政區
+            # （市立…國中）或候選無行政區時才直接採用。
+            cd = cands[0].get("district") or ""
+            if d and cd and d != cd:
                 return None
             return cands[0]
         if len(cands) > 1:
@@ -526,11 +528,12 @@ def build_ipmap_ranges(devs, loc_meta, match_school):
         cands = loc_by_core.get(core_name(name)) or []
         d = district_of(name)
         if len(cands) == 1:
-            # 同名校（縣市合併後不同區同校名）：網段表名稱帶行政區時，
-            # 唯一候選地點的行政區不同就不可誤配（例：田寮區新興國小的
-            # 網段不可指到新興區新興國小）。不配對時由裝置 IP 推導補位，
-            # 或判定為無法判定，好過顯示錯誤學校。
-            if d and cands[0][1].get("district") and cands[0][1].get("district") != d:
+            # 同名校防呆：網段校名帶行政區時，Jamf 地點的行政區必須相同，
+            # 否則視為該校在 Jamf 無地點（回傳 None → 該網段不對應任何學校），
+            # 不可把田寮區新興國小的網段對到新興區新興國小。地點行政區
+            # 未分類時不擋（名稱解析不到行政區的少數地點）。
+            cd = cands[0][1].get("district") or ""
+            if d and cd and cd != "未分類" and d != cd:
                 return None
             return cands[0][0]
         if len(cands) > 1:
@@ -794,6 +797,28 @@ def main():
                    "lookupUrl": CFG.get("lookupUrl", "")},
                   f, ensure_ascii=False, separators=(",", ":"))
     ranges = build_ipmap_ranges(devs, loc_meta, match_school)
+    # 網段對應得到 Jamf 地點、但該地點目前 0 台裝置的學校：補產一份
+    # 空的學校資料檔（總數 0），讓判定服務回傳真實檔案位置，網站與
+    # 檢視頁能正確顯示「0 台」，而不是 file 為空造成載入失敗。
+    # 全市彙總（city）維持只計有裝置的學校，不受此補檔影響。
+    n_empty = 0
+    for r in ranges:
+        lid = r["locationId"]
+        if lid in file_of:
+            continue
+        meta = loc_meta.get(lid) or {"name": r.get("name", ""), "district": "", "level": ""}
+        s = summarize([])
+        s.update({"name": meta["name"], "district": meta["district"], "level": meta["level"]})
+        token = school_file_token(lid, secret)
+        file_of[lid] = f"data/schools/{token}.json"
+        with open(os.path.join(a.outdir, "schools", f"{token}.json"), "w", encoding="utf-8") as f:
+            json.dump({"generatedAt": iso(now), "name": meta["name"],
+                       "district": meta["district"], "level": meta["level"],
+                       "thresholds": thresholds, "city": city,
+                       "summary": s, "devices": []}, f, ensure_ascii=False, separators=(",", ":"))
+        n_empty += 1
+    if n_empty:
+        log(f"補產 0 台裝置學校的資料檔：{n_empty} 校")
     private_ranges = []
     for r in ranges:
         lid = r["locationId"]
