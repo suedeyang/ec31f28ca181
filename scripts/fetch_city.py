@@ -459,10 +459,14 @@ def build_school_matcher():
 
     def match(name):
         cands = by_core.get(core_name(name)) or []
+        d = district_of(name)
         if len(cands) == 1:
+            # 同名校（縣市合併後不同區同校名）：名稱帶行政區時，候選校的
+            # 行政區不同就視為不是同一間，不可因「只有一個候選」就誤配。
+            if d and cands[0].get("district") and cands[0].get("district") != d:
+                return None
             return cands[0]
         if len(cands) > 1:
-            d = district_of(name)
             same = [c for c in cands if c.get("district") == d]
             if len(same) == 1:
                 return same[0]
@@ -520,10 +524,16 @@ def build_ipmap_ranges(devs, loc_meta, match_school):
 
     def loc_for(name):
         cands = loc_by_core.get(core_name(name)) or []
+        d = district_of(name)
         if len(cands) == 1:
+            # 同名校（縣市合併後不同區同校名）：網段表名稱帶行政區時，
+            # 唯一候選地點的行政區不同就不可誤配（例：田寮區新興國小的
+            # 網段不可指到新興區新興國小）。不配對時由裝置 IP 推導補位，
+            # 或判定為無法判定，好過顯示錯誤學校。
+            if d and cands[0][1].get("district") and cands[0][1].get("district") != d:
+                return None
             return cands[0][0]
         if len(cands) > 1:
-            d = district_of(name)
             same = [c for c in cands if c[1].get("district") == d]
             if len(same) == 1:
                 return same[0][0]
