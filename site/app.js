@@ -5,7 +5,7 @@
   const PREF_KEY = 'khhBatt.pref.v1';
   const REFRESH_MS = 10 * 60 * 1000; // 每 10 分鐘重讀資料檔（伺服器每小時更新一次）
   const STALE_DATA_MIN = 150; // 每小時抓一次；超過 2.5 小時才提醒「可能延遲」
-  const APP_VERSION = '2.0.3'; // 改版時同步改 sw.js、version.json、index.html 的 ?v=
+  const APP_VERSION = '2.0.4'; // 改版時同步改 sw.js、version.json、index.html 的 ?v=
   const FLAG = {
     critical: { t: '電量危險', c: 'var(--crit)' },
     low: { t: '電量偏低', c: 'var(--low)' },

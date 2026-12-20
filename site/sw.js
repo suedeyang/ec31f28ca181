@@ -3,7 +3,7 @@
  * 策略：網頁與程式「網路優先、斷線才用快取」；data/ 下的資料檔與 version.json 一律直接上網拿，不快取。
  * 新版 Service Worker 裝好後先等待，使用者按「立即更新」才接手（避免畫面用到一半被換掉）。
  */
-const VERSION = '2.0.3';
+const VERSION = '2.0.4';
 const CACHE = `khh-ipad-monitor-v${VERSION}`;
 const SHELL = [
   './',
